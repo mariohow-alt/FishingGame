@@ -15,4 +15,4 @@ MonoBehaviour:
   fishName: BlueFish
   fishSprite: {fileID: 0}
   fishSize: 1
-  miniGamePrefab: {fileID: 10268575339750831, guid: 0cf5e321d22bf3f4297f840efed4c64a, type: 3}
+  miniGamePrefab: {fileID: 2442249338754564901, guid: 2d83c89e1f49c3440b20ade2c8c61e98, type: 3}

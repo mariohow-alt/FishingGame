@@ -5,6 +5,7 @@ using System.Collections;
 public class FishingController : MonoBehaviour
 {
     public TextMeshProUGUI statusText;
+    public CatchResultUI catchResultPanel;
 
     [Header("鱼数据与UI池")]
     public FishData[] allFishTypes;
@@ -65,14 +66,23 @@ public class FishingController : MonoBehaviour
         if (result)
         {
             statusText.text = $"Caught:{caughtFish.fishName}";
-            // 这里后续可以加上把鱼放入图鉴的逻辑
+            // 弹出战利品面板
+            bool isPanelClosed = false;
+            catchResultPanel.ShowResult(caughtFish, () => {
+                isPanelClosed = true;
+            });
+
+            // 等待玩家点击“收入图鉴”
+            yield return new WaitUntil(() => isPanelClosed);
+
+            // （以后可以在这里把鱼存入图鉴数据或背包）
+
         }
         else
         {
             statusText.text = "It got away...";
+            yield return new WaitForSeconds(2f);
         }
-
-        yield return new WaitForSeconds(2f);
         statusText.text = "Press [Space] to Cast";
         isFishing = false;
     }
