@@ -65,8 +65,12 @@ public class FishingController : MonoBehaviour
 
         if (result)
         {
-            statusText.text = $"Caught:{caughtFish.fishName}";
-            // 弹出战利品面板
+            statusText.text = "";
+
+            if (SaveManager.Instance != null)
+            {
+                SaveManager.Instance.AddFishToCollection(caughtFish);
+            }
             bool isPanelClosed = false;
             catchResultPanel.ShowResult(caughtFish, () => {
                 isPanelClosed = true;
