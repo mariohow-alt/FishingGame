@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Fish_BlueFish
   m_EditorClassIdentifier: 
   fishName: BlueFish
-  fishSprite: {fileID: 0}
+  fishSprite: {fileID: -9203537412118922803, guid: c51f992d6eadc6946a6b602d76ddb205, type: 3}
   fishSize: 1
   miniGamePrefab: {fileID: 2442249338754564901, guid: 2d83c89e1f49c3440b20ade2c8c61e98, type: 3}

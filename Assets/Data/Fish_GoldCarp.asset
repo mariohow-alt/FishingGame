@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Fish_GoldCarp
   m_EditorClassIdentifier: 
   fishName: Gold Carp
-  fishSprite: {fileID: 0}
+  fishSprite: {fileID: 1678676215233787851, guid: 2a79fcb1eadd6e84a87bf9bed6ad0ddb, type: 3}
   fishSize: 3
   miniGamePrefab: {fileID: 10268575339750831, guid: 0cf5e321d22bf3f4297f840efed4c64a, type: 3}

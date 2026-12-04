@@ -13,6 +13,6 @@ MonoBehaviour:
   m_Name: Fish_PufferFish
   m_EditorClassIdentifier: 
   fishName: pufferfish
-  fishSprite: {fileID: 0}
+  fishSprite: {fileID: 4866182238925101983, guid: 22fe18751f3209f4398abef0970b52b0, type: 3}
   fishSize: 1
   miniGamePrefab: {fileID: 5375351864900232473, guid: b3c3ce5f2597dd046b0cd719172f5ee3, type: 3}
