@@ -10,6 +10,7 @@ GameObject:
   m_Component:
   - component: {fileID: 7483349155094933334}
   - component: {fileID: 4934567910890733564}
+  - component: {fileID: 8568524258013897023}
   m_Layer: 0
   m_Name: Ripple
   m_TagString: Untagged
@@ -27,7 +28,7 @@ Transform:
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
   m_LocalPosition: {x: 953.6779, y: 452.23148, z: 0}
-  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_LocalScale: {x: 4, y: 4, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children: []
   m_Father: {fileID: 0}
@@ -75,7 +76,7 @@ SpriteRenderer:
   m_LightmapParameters: {fileID: 0}
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 0
+  m_SortingOrder: 15
   m_Sprite: {fileID: -2001549890549242753, guid: 0563e1a1d19e5894084b77f92d2ed643, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 0.98039216}
   m_FlipX: 0
@@ -87,3 +88,22 @@ SpriteRenderer:
   m_WasSpriteAssigned: 1
   m_MaskInteraction: 0
   m_SpriteSortPoint: 0
+--- !u!114 &8568524258013897023
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2558640150311728408}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9ca56837496a5084ea1b5cae2a9d7fa3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  expandSpeed: 2
+  fadeSpeed: 3
+  frames:
+  - {fileID: -2001549890549242753, guid: 0563e1a1d19e5894084b77f92d2ed643, type: 3}
+  - {fileID: -5515243490845997731, guid: 0563e1a1d19e5894084b77f92d2ed643, type: 3}
+  - {fileID: -8971687091379179229, guid: 0563e1a1d19e5894084b77f92d2ed643, type: 3}
+  frameRate: 0.6
