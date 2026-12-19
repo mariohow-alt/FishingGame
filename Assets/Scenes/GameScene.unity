@@ -352,6 +352,9 @@ MonoBehaviour:
   - {fileID: 11400000, guid: cabf07449e2c08a488bf78a269a577e7, type: 2}
   - {fileID: 11400000, guid: 418efa938dc345b4382089f7922367a3, type: 2}
   - {fileID: 11400000, guid: 3ef14095b0fac6d458ea5a1c60cabe63, type: 2}
+  - {fileID: 11400000, guid: af8172459be33e2499873140d4152924, type: 2}
+  - {fileID: 11400000, guid: 80e3253541c3f2b4bb2552ed4a6f109f, type: 2}
+  - {fileID: 11400000, guid: 1fbd9309aa2f3e844bea68b644178990, type: 2}
   detailPanel: {fileID: 593222428}
 --- !u!1 &177530996
 GameObject:
@@ -1172,7 +1175,7 @@ RectTransform:
   m_AnchorMin: {x: 0.5, y: 0.5}
   m_AnchorMax: {x: 0.5, y: 0.5}
   m_AnchoredPosition: {x: 0, y: 0}
-  m_SizeDelta: {x: 1080, y: 720}
+  m_SizeDelta: {x: 1440, y: 810}
   m_Pivot: {x: 0.5, y: 0.5}
 --- !u!114 &593222426
 MonoBehaviour:
@@ -1615,6 +1618,10 @@ MonoBehaviour:
   - {fileID: 11400000, guid: dbcb97928d9e4284eaa96f5c15784242, type: 2}
   - {fileID: 11400000, guid: cabf07449e2c08a488bf78a269a577e7, type: 2}
   - {fileID: 11400000, guid: 418efa938dc345b4382089f7922367a3, type: 2}
+  - {fileID: 11400000, guid: af8172459be33e2499873140d4152924, type: 2}
+  - {fileID: 11400000, guid: 80e3253541c3f2b4bb2552ed4a6f109f, type: 2}
+  - {fileID: 11400000, guid: 1fbd9309aa2f3e844bea68b644178990, type: 2}
+  - {fileID: 11400000, guid: 3ef14095b0fac6d458ea5a1c60cabe63, type: 2}
   canvasTransform: {fileID: 1963251703}
   bobberPrefab: {fileID: 7725432733223703467, guid: 2561c2574a7cbb644ab4ae31da8d9d1c, type: 3}
 --- !u!4 &730030122
